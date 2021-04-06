@@ -1,16 +1,16 @@
 # Electronic Health Certificate FAQ
 
-## What transports are available?
+## What is an Electronic Health Certificate?
+
+A Electronic Health Certificate contains health information (vaccinations, test results, recovery statements) about a specific person (subject). The information is electronically signed by the issuer (e.g. a country). It also contains information about issuing country, signing key identifier, time of issuing and expiration time.
+
+## How can Electronic Health Certificate be transported?
 
 The initial specification defines two transport encodings:
 
 - *Raw* is used in APIs and contains a "CBOR Web Token" (CWT) as defined in [RFC 8392](https://tools.ietf.org/html/rfc8392). It is used mainly by APIs, but could also be used for binary transports like NFC and BLE.
 
 - *Barcode* is used for mobile apps and paper and contains a [Base45](https://datatracker.ietf.org/doc/draft-faltstrom-base45) encoded compressed CWT. This encoding is not be used outside the optical transport context, and should be decoded and decompressed after scanning.
-
-## What's inside the Health Certificate?
-
-The Health Certificate contains information about issuing country, signing key identifier, time of issuing and expiration and -- most importantly -- the health certificate payload.
 
 ## Who defines the Health Certificate payload?
 
