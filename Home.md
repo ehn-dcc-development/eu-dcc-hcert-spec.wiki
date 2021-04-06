@@ -1,1 +1,4 @@
-Welcome to the hcert-spec wiki!
+Welcome to the Electronic Health Certificates specification WIKI!
+
+- [[Frequently Asked Questions|FAQ]]
+
