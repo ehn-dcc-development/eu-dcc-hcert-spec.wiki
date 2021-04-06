@@ -1,4 +1,4 @@
-# Electronic Health Certificate FAQ
+# Frequently Asked Questions
 
 ## What is an Electronic Health Certificate?
 
