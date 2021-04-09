@@ -34,7 +34,7 @@ In order to verify a Health Certificate, the following components are required:
    1. Scan optical code (Aztec or QR)
    2. Check for leading "HC1" preamble
    3. Decode remaining payload (including spaces) using Base45
-   4. Decompress decoded data
+   4. Decompress decoded data (the decoded data includes a compression header)
 2. Check CWT
    1. Parse decompressed data as a CWT
    2. Verify CWT against all trusted keys (using kid from CWT protected as hint)
